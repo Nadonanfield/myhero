@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title> project </title>
+</head>
+<body>
+   ชื่อ-นาสกุล: <hr> <br>
+      ชื่อเล่น: <br>
+      ชั้น: <br>
+   เลขที่: <br>
+</body>
+</html>
